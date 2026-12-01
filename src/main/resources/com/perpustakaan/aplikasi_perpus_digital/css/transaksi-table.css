@@ -1,0 +1,161 @@
+/* ========================================
+   TABLEVIEW UTAMA
+======================================== */
+
+.transaksi-table {
+    -fx-background-color: #FFFFFF;
+    -fx-background-insets: 0;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-padding: 0;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1px;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ========================================
+   HEADER TABEL - GRADIENT
+======================================== */
+
+.transaksi-table .column-header-background {
+    -fx-background-color: linear-gradient(
+        to right,
+        #113285,
+        #235ee7,
+        #3b82f6
+    );
+    -fx-background-insets: 0;
+    -fx-background-radius: 10px 10px 0 0;
+    -fx-padding: 0;
+}
+
+.transaksi-table .column-header {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+    -fx-padding: 16px 14px;
+    -fx-size: 48px;
+}
+
+.transaksi-table .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.transaksi-table .column-header-background .filler,
+.transaksi-table .filler {
+    -fx-background-color: transparent;
+}
+
+/* ========================================
+   BARIS TABEL
+======================================== */
+
+.transaksi-table .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent transparent #E5E7EB transparent;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 4px 0;
+    -fx-cell-size: 54px;
+}
+
+.transaksi-table .table-row-cell:empty {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent;
+}
+
+.transaksi-table .table-row-cell:hover {
+    -fx-background-color: #F8FAFC;
+}
+
+.transaksi-table .table-row-cell:selected,
+.transaksi-table .table-row-cell:selected:focused {
+    -fx-background-color: rgba(59, 130, 246, 0.15);
+    -fx-background-insets: 0;
+    -fx-border-color: transparent transparent #E5E7EB transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.transaksi-table .table-row-cell:selected .table-cell {
+    -fx-text-fill: #1F2937;
+}
+
+/* ========================================
+   CELL / ISI KOLOM
+======================================== */
+
+.transaksi-table .table-cell {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 13px;
+    -fx-padding: 0 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-color: transparent;
+}
+
+.transaksi-table .table-cell:focused {
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+}
+
+.transaksi-table:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-background-insets: 0;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+
+.transaksi-table .virtual-flow {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 0 0 10px 10px;
+}
+
+.transaksi-table .placeholder .label {
+    -fx-text-fill: #94A3B8;
+    -fx-font-size: 13px;
+}
+
+/* ========================================
+   SEMANTIC CELL & STATUS STYLES
+======================================== */
+
+.transaksi-table .cell-kode {
+    -fx-text-fill: #2563EB;
+    -fx-font-weight: bold;
+}
+
+.cell-member-name {
+    -fx-text-fill: #0F172A;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: bold;
+}
+
+.cell-member-info {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 11px;
+}
+
+.transaksi-table .status-aktif {
+    -fx-text-fill: #2563EB;
+    -fx-font-weight: bold;
+}
+
+.transaksi-table .status-sebagian {
+    -fx-text-fill: #D97706;
+    -fx-font-weight: bold;
+}
+
+.transaksi-table .status-terlambat {
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: bold;
+}
+
+.transaksi-table .status-selesai {
+    -fx-text-fill: #16A34A;
+    -fx-font-weight: bold;
+}

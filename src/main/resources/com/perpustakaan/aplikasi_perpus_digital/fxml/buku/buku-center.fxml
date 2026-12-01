@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="18.0" style="-fx-background-color: #F8FAFC;" stylesheets="@../../css/transaksi-table.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.perpustakaan.aplikasi_perpus_digital.controller.buku.BukuCenterController">
+    <padding>
+        <Insets bottom="22.0" left="24.0" right="24.0" top="22.0" />
+    </padding>
+    <children>
+        <StackPane style="-fx-background-color: linear-gradient(to right, #113285, #235ee7, #3b82f6); -fx-background-radius: 14;">
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="16.0">
+                    <padding>
+                        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+                    </padding>
+                    <children>
+                        <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label text="MASTER DATA" textFill="#DBEAFE">
+                                    <font>
+                                        <Font name="System Bold" size="11.0" />
+                                    </font>
+                                </Label>
+                                <Label text="Manajemen Buku" textFill="#FFFFFF">
+                                    <font>
+                                        <Font name="System Bold" size="22.0" />
+                                    </font>
+                                </Label>
+                                <Label text="Kelola katalog judul buku, ISBN, lokasi rak, dan ketersediaan stok eksemplar." textFill="#E0E7FF">
+                                    <font>
+                                        <Font size="12.5" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </VBox>
+                        <Button fx:id="btnTambahBuku" onAction="#handleTambahBuku" style="-fx-background-color: #FFFFFF; -fx-text-fill: #1D4ED8; -fx-background-radius: 8; -fx-padding: 10 18; -fx-font-weight: bold; -fx-font-size: 13px; -fx-cursor: hand;" text="+ Tambah Buku" />
+                    </children>
+                </HBox>
+            </children>
+        </StackPane>
+
+        <GridPane hgap="14.0">
+            <columnConstraints>
+                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="90.0" prefHeight="90.0" />
+            </rowConstraints>
+            <children>
+                <VBox spacing="6.0" styleClass="card-panel" GridPane.columnIndex="0">
+                    <padding>
+                        <Insets bottom="14.0" left="18.0" right="18.0" top="14.0" />
+                    </padding>
+                    <children>
+                        <Label text="Total Judul" textFill="#64748B">
+                            <font>
+                                <Font size="12.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblTotalJudul" text="0 Judul" textFill="#0F172A">
+                            <font>
+                                <Font name="System Bold" size="22.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </VBox>
+
+                <VBox spacing="6.0" styleClass="card-panel" GridPane.columnIndex="1">
+                    <padding>
+                        <Insets bottom="14.0" left="18.0" right="18.0" top="14.0" />
+                    </padding>
+                    <children>
+                        <Label text="Total Eksemplar" textFill="#64748B">
+                            <font>
+                                <Font size="12.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblTotalEksemplar" text="0 Eksemplar" textFill="#2563EB">
+                            <font>
+                                <Font name="System Bold" size="22.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </VBox>
+
+                <VBox spacing="6.0" styleClass="card-panel" GridPane.columnIndex="2">
+                    <padding>
+                        <Insets bottom="14.0" left="18.0" right="18.0" top="14.0" />
+                    </padding>
+                    <children>
+                        <Label text="Eksemplar Tersedia" textFill="#64748B">
+                            <font>
+                                <Font size="12.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblTersedia" text="0 Tersedia" textFill="#16A34A">
+                            <font>
+                                <Font name="System Bold" size="22.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </VBox>
+
+                <VBox spacing="6.0" styleClass="card-panel" GridPane.columnIndex="3">
+                    <padding>
+                        <Insets bottom="14.0" left="18.0" right="18.0" top="14.0" />
+                    </padding>
+                    <children>
+                        <Label text="Sedang Dipinjam" textFill="#64748B">
+                            <font>
+                                <Font size="12.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblDipinjam" text="0 Dipinjam" textFill="#D97706">
+                            <font>
+                                <Font name="System Bold" size="22.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </VBox>
+            </children>
+        </GridPane>
+
+        <VBox spacing="14.0" styleClass="card-panel" VBox.vgrow="ALWAYS">
+            <padding>
+                <Insets bottom="18.0" left="18.0" right="18.0" top="18.0" />
+            </padding>
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="12.0">
+                    <children>
+                        <TextField fx:id="txtSearch" prefHeight="38.0" prefWidth="300.0" promptText="Cari kode, judul, penulis, penerbit, atau ISBN..." styleClass="input-field" />
+                        <ComboBox fx:id="cmbKategoriFilter" prefHeight="38.0" prefWidth="170.0" styleClass="filter-combo" />
+                        <ComboBox fx:id="cmbStatusFilter" prefHeight="38.0" prefWidth="165.0" styleClass="filter-combo" />
+                        <Region HBox.hgrow="ALWAYS" />
+                        <Label fx:id="lblResultCount" text="0 buku ditampilkan" textFill="#64748B">
+                            <font>
+                                <Font size="12.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </HBox>
+
+                <TableView fx:id="tblBuku" styleClass="transaksi-table" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colCover" prefWidth="78.0" sortable="false" text="Cover" />
+                        <TableColumn fx:id="colKode" prefWidth="90.0" text="Kode" />
+                        <TableColumn fx:id="colJudul" prefWidth="260.0" text="Judul &amp; Penulis" />
+                        <TableColumn fx:id="colKategori" prefWidth="105.0" text="Kategori" />
+                        <TableColumn fx:id="colPenerbit" prefWidth="170.0" text="Penerbit &amp; Tahun" />
+                        <TableColumn fx:id="colRak" prefWidth="80.0" text="Rak" />
+                        <TableColumn fx:id="colStok" prefWidth="95.0" text="Stok" />
+                        <TableColumn fx:id="colStatus" prefWidth="125.0" text="Status" />
+                        <TableColumn fx:id="colAksi" prefWidth="130.0" text="Aksi" />
+                    </columns>
+                    <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                    </columnResizePolicy>
+                </TableView>
+            </children>
+        </VBox>
+    </children>
+</VBox>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefWidth="490.0" spacing="12.0" style="-fx-background-color: #FFFFFF;" stylesheets="@../../css/app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.perpustakaan.aplikasi_perpus_digital.controller.buku.BukuFormDialogController">
+    <padding>
+        <Insets bottom="22.0" left="24.0" right="24.0" top="22.0" />
+    </padding>
+    <children>
+        <VBox spacing="4.0">
+            <children>
+                <Label fx:id="lblFormTitle" text="Tambah Buku Baru" textFill="#0F172A">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <Label text="Lengkapi informasi katalog dan stok buku perpustakaan." textFill="#64748B">
+                    <font>
+                        <Font size="12.5" />
+                    </font>
+                </Label>
+            </children>
+        </VBox>
+
+        <HBox spacing="12.0">
+            <children>
+                <VBox spacing="5.0" prefWidth="150.0">
+                    <children>
+                        <Label text="Kode Buku *" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtKodeBuku" promptText="BK-009" styleClass="input-field" />
+                    </children>
+                </VBox>
+                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="ISBN" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtIsbn" promptText="978-602-xxx-xxx-x" styleClass="input-field" />
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+
+        <VBox spacing="5.0">
+            <children>
+                <Label text="Judul Buku *" textFill="#334155">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="txtJudul" promptText="Masukkan judul lengkap buku" styleClass="input-field" />
+            </children>
+        </VBox>
+
+        <HBox spacing="12.0">
+            <children>
+                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="Penulis *" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtPenulis" promptText="Nama pengarang" styleClass="input-field" />
+                    </children>
+                </VBox>
+                <VBox spacing="5.0" prefWidth="180.0">
+                    <children>
+                        <Label text="Kategori *" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtKategori" promptText="Fiksi / Sains / Teknologi" styleClass="input-field" />
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+
+        <HBox spacing="12.0">
+            <children>
+                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="Penerbit" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtPenerbit" promptText="Nama penerbit" styleClass="input-field" />
+                    </children>
+                </VBox>
+                <VBox spacing="5.0" prefWidth="110.0">
+                    <children>
+                        <Label text="Tahun Terbit *" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtTahunTerbit" promptText="2024" styleClass="input-field" />
+                    </children>
+                </VBox>
+                <VBox spacing="5.0" prefWidth="105.0">
+                    <children>
+                        <Label text="Lokasi Rak" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtRak" promptText="Rak A1" styleClass="input-field" />
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+
+        <HBox spacing="12.0">
+            <children>
+                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="Jumlah Total Eksemplar *" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtJumlahTotal" promptText="Contoh: 5" styleClass="input-field" />
+                    </children>
+                </VBox>
+                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label text="Jumlah Tersedia *" textFill="#334155">
+                            <font>
+                                <Font name="System Bold" size="12.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtJumlahTersedia" promptText="Contoh: 5" styleClass="input-field" />
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+
+        <Label fx:id="lblError" managed="false" styleClass="error-label" visible="false" wrapText="true" />
+
+        <HBox alignment="CENTER_RIGHT" spacing="10.0">
+            <VBox.margin>
+                <Insets top="6.0" />
+            </VBox.margin>
+            <children>
+                <Region HBox.hgrow="ALWAYS" />
+                <Button onAction="#handleBatal" styleClass="btn-secondary" text="Batal" />
+                <Button defaultButton="true" onAction="#handleSimpan" styleClass="btn-primary" text="Simpan" />
+            </children>
+        </HBox>
+    </children>
+</VBox>

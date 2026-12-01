@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefWidth="430.0" spacing="14.0" style="-fx-background-color: #FFFFFF;" stylesheets="@../../css/app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.perpustakaan.aplikasi_perpus_digital.controller.kategori.KategoriFormDialogController">
+    <padding>
+        <Insets bottom="22.0" left="24.0" right="24.0" top="22.0" />
+    </padding>
+    <children>
+        <VBox spacing="4.0">
+            <children>
+                <Label fx:id="lblFormTitle" text="Tambah Kategori Baru" textFill="#0F172A">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <Label text="Atur kode dan nama klasifikasi kategori buku." textFill="#64748B">
+                    <font>
+                        <Font size="12.5" />
+                    </font>
+                </Label>
+            </children>
+        </VBox>
+
+        <VBox spacing="6.0">
+            <children>
+                <Label text="Kode Kategori *" textFill="#334155">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="txtKode" promptText="Contoh: KT-08" styleClass="input-field" />
+            </children>
+        </VBox>
+
+        <VBox spacing="6.0">
+            <children>
+                <Label text="Nama Kategori *" textFill="#334155">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="txtNama" promptText="Contoh: Biografi" styleClass="input-field" />
+            </children>
+        </VBox>
+
+        <VBox spacing="6.0">
+            <children>
+                <Label text="Deskripsi" textFill="#334155">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Label>
+                <TextArea fx:id="txtDeskripsi" prefRowCount="3" promptText="Penjelasan singkat cakupan kategori ini..." styleClass="input-field" wrapText="true" />
+            </children>
+        </VBox>
+
+        <Label fx:id="lblError" managed="false" styleClass="error-label" visible="false" wrapText="true" />
+
+        <HBox alignment="CENTER_RIGHT" spacing="10.0">
+            <VBox.margin>
+                <Insets top="4.0" />
+            </VBox.margin>
+            <children>
+                <Region HBox.hgrow="ALWAYS" />
+                <Button onAction="#handleBatal" styleClass="btn-secondary" text="Batal" />
+                <Button defaultButton="true" onAction="#handleSimpan" styleClass="btn-primary" text="Simpan" />
+            </children>
+        </HBox>
+    </children>
+</VBox>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane fx:id="mainBorderPane" minHeight="680.0" minWidth="1080.0" prefHeight="753.0" prefWidth="1300.0" style="-fx-background-color: #F4F6F9;" stylesheets="@../../css/app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.perpustakaan.aplikasi_perpus_digital.controller.layout.MainLayoutController">
+    <left>
+        <fx:include fx:id="sidebar" source="sidebar-view.fxml" />
+    </left>
+    <center>
+        <BorderPane fx:id="workspacePane">
+            <top>
+                <fx:include fx:id="topbar" source="topbar-view.fxml" />
+            </top>
+        </BorderPane>
+    </center>
+</BorderPane>

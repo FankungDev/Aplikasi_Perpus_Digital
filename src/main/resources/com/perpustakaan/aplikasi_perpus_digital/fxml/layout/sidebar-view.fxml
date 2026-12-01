@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox prefHeight="753.0" prefWidth="265.0" spacing="4.0" styleClass="sidebar-container"
+      fx:controller="com.perpustakaan.aplikasi_perpus_digital.controller.layout.SidebarController"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <padding>
+        <Insets bottom="16.0" left="14.0" right="14.0" top="12.0" />
+    </padding>
+    <children>
+        <HBox alignment="CENTER_LEFT" prefHeight="48.0" prefWidth="200.0" style="-fx-padding: 0 0 8 8;">
+            <children>
+                <Text fill="#0F172A" strokeType="OUTSIDE" strokeWidth="0.0" text="Perpustakaan">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Text>
+            </children>
+        </HBox>
+
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="nav-section-title" text="MASTER DATA">
+            <VBox.margin>
+                <Insets bottom="2.0" left="10.0" top="6.0" />
+            </VBox.margin>
+        </Text>
+
+        <HBox fx:id="menuDashboard" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item, nav-item-active">
+            <children>
+                <Label styleClass="nav-label" text="Dashboard" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuAnggota" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Anggota" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuBuku" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Manajemen Buku" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuKategori" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Kategori" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuPenerbit" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Penerbit" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuPetugas" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Petugas" />
+            </children>
+        </HBox>
+
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="nav-section-title" text="TRANSAKSI">
+            <VBox.margin>
+                <Insets bottom="2.0" left="10.0" top="12.0" />
+            </VBox.margin>
+        </Text>
+
+        <HBox fx:id="menuPeminjaman" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Peminjaman" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuPengembalian" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Pengembalian" />
+            </children>
+        </HBox>
+
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="nav-section-title" text="LAPORAN">
+            <VBox.margin>
+                <Insets bottom="2.0" left="10.0" top="12.0" />
+            </VBox.margin>
+        </Text>
+
+        <HBox fx:id="menuLaporanPeminjaman" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Peminjaman" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuLaporanAnggota" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Anggota" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuLaporanBuku" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Buku" />
+            </children>
+        </HBox>
+
+        <HBox fx:id="menuLaporanPetugas" alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item">
+            <children>
+                <Label styleClass="nav-label" text="Petugas" />
+            </children>
+        </HBox>
+
+        <Region VBox.vgrow="ALWAYS" />
+
+        <HBox alignment="CENTER_LEFT" onMouseClicked="#onLogoutClick" prefHeight="38.0" prefWidth="200.0" styleClass="nav-item, nav-item-logout">
+            <children>
+                <Label styleClass="nav-label" text="Keluar" />
+            </children>
+        </HBox>
+    </children>
+</VBox>

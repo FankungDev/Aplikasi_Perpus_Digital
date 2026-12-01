@@ -1,0 +1,13 @@
+.btn-close {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 16;
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.btn-close:hover {
+    -fx-background-color: #EF4444;
+    -fx-text-fill: #FFFFFF;
+}

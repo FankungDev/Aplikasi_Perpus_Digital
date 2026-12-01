@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="16.0" style="-fx-background-color: #F8FAFC;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.perpustakaan.aplikasi_perpus_digital.controller.common.ModulePlaceholderController">
+    <padding>
+        <Insets bottom="32.0" left="32.0" right="32.0" top="32.0" />
+    </padding>
+    <children>
+        <VBox alignment="CENTER_LEFT" maxWidth="560.0" spacing="12.0" styleClass="placeholder-card">
+            <children>
+                <Label style="-fx-background-color: #EFF6FF; -fx-text-fill: #1D4ED8; -fx-padding: 4 10; -fx-background-radius: 6; -fx-font-weight: bold;" text="MODUL SIAP DIKEMBANGKAN" />
+                <Label fx:id="lblModuleTitle" text="Judul Modul" textFill="#0F172A">
+                    <font>
+                        <Font name="System Bold" size="22.0" />
+                    </font>
+                </Label>
+                <Label fx:id="lblModuleDescription" text="Deskripsi modul akan tampil di sini." textFill="#64748B" wrapText="true">
+                    <font>
+                        <Font size="13.5" />
+                    </font>
+                </Label>
+                <Button onAction="#handleBackToDashboard" styleClass="btn-primary" text="Kembali ke Dashboard" />
+            </children>
+        </VBox>
+    </children>
+</VBox>

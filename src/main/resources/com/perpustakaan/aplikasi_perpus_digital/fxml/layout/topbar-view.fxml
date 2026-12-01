@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox alignment="CENTER_LEFT" minHeight="60.0" prefHeight="60.0" spacing="12.0" styleClass="topbar-container"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.perpustakaan.aplikasi_perpus_digital.controller.layout.TopbarController">
+    <padding>
+        <Insets left="24.0" right="24.0" />
+    </padding>
+    <children>
+        <HBox alignment="CENTER_LEFT" spacing="8.0">
+            <children>
+                <Label fx:id="lblBreadcrumbSection" styleClass="breadcrumb-section" text="Master Data" />
+                <Label styleClass="breadcrumb-separator" text="›" />
+                <Label fx:id="lblBreadcrumbPage" styleClass="breadcrumb-page" text="Dashboard" />
+            </children>
+        </HBox>
+
+        <Region HBox.hgrow="ALWAYS" />
+
+        <HBox alignment="CENTER_RIGHT" spacing="14.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="7.0">
+                    <children>
+                        <Region maxHeight="14.0" maxWidth="14.0" minHeight="14.0" minWidth="14.0" styleClass="topbar-icon-calendar" />
+                        <Label fx:id="lblCurrentDate" styleClass="topbar-date" text="Sabtu, 28 Nov 2026" />
+                    </children>
+                </HBox>
+
+                <Label styleClass="topbar-dot" text="·" />
+
+                <HBox alignment="CENTER_LEFT" spacing="7.0">
+                    <children>
+                        <Region maxHeight="14.0" maxWidth="14.0" minHeight="14.0" minWidth="14.0" styleClass="topbar-icon-clock" />
+                        <Label fx:id="lblCurrentTime" styleClass="topbar-time" text="00:00:00" />
+                    </children>
+                </HBox>
+
+                <Region maxHeight="28.0" minHeight="28.0" prefWidth="1.0" styleClass="topbar-divider" />
+
+                <HBox alignment="CENTER_LEFT" fillHeight="false" spacing="10.0">
+                    <children>
+                        <StackPane maxHeight="34.0" maxWidth="34.0" minHeight="34.0" minWidth="34.0" prefHeight="34.0" prefWidth="34.0" styleClass="user-avatar-badge">
+                            <children>
+                                <Label fx:id="lblAvatarInitials" styleClass="user-avatar-text" text="RM" />
+                            </children>
+                        </StackPane>
+                        <VBox alignment="CENTER_LEFT" spacing="1.0">
+                            <children>
+                                <Label fx:id="lblUserName" styleClass="user-profile-name" text="Rizky Maulana" />
+                                <Label fx:id="lblUserRole" styleClass="user-profile-role" text="Administrator" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </HBox>
+    </children>
+</HBox>
